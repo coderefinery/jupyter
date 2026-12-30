@@ -1,4 +1,4 @@
-# Jupyter Notebooks
+# Motivation
 
 ```{objectives}
 - Get an idea of the purpose of Jupyter.
@@ -10,7 +10,7 @@
 - 0 min exercises
 ```
 
-## Motivation for Jupyter Notebooks
+## What is a Jupyter Notebook?
 
 Jupyter Notebook is a tool for creating and sharing documents that contain live code, equations, visualizations, and narrative text.
 
@@ -31,10 +31,12 @@ Jupyter Notebooks can contain much more than just regular code. (CC-BY).
 
 ### Jupyter Notebook-ish functionalities are widely used
 
-Many tools can have Jupyter-like behaviour: code and markdown cells
-- VSCode
-- Google Colab
-- GitHub Codespaces
+Many tools provide Jupyter-like notebooks with interleaved code and Markdown cells, including:
+- VS Code (native notebook editor and integrated terminal)
+- JupyterLab Desktop and Anaconda Navigator
+- Cloud-hosted platforms such as Google Colab and GitHub Codespaces
+
+See {ref}`alternative-interfaces` in the next episode for details on working with Jupyter notebooks in VS Code and other interfaces.
 
 ---
 
@@ -118,6 +120,10 @@ For further inspiration, head over to the
   there are **still limitations**.
 - Notebooks **aren't named by default** and tend to **acquire a bunch of
   unrelated stuff**.  Be careful with organization!
+- Reproducibility requires recording dependencies and running cells in order:
+  a large-scale study of biomedical publications found that only a small fraction
+  of published Jupyter notebooks could be re-executed cleanly with identical results
+  ([Samuel & Mietchen, *GigaScience*, 2024](https://doi.org/10.1093/gigascience/giad113)).
 - See also <https://scicomp.aalto.fi/scicomp/jupyter-pitfalls/>.
 
 
