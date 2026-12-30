@@ -42,7 +42,7 @@ Components of a Jupyter notebook.
 ## Navigation
 
 ```{figure} img/JupyterInterface.png
-:alt: Jupyter used interface has a file browser and a notebook view
+:alt: JupyterLab user interface showing the left-hand file browser sidebar and a notebook editor on the right
 :width: 100%
 
 Jupyter Lab user interface has a left side toolbar – that has a file browser and a git tab. The file browser shows the file that Jupyter Lab was opened in. The right side shows the files that are open. You can have split view by dragging from the top tab view. (CC-BY)
@@ -161,15 +161,56 @@ It can also happen that these shortcuts interfere with browser shortcuts.
 
 ---
 
+(alternative-interfaces)=
+
+## Alternative interfaces for Jupyter notebooks
+
+While this lesson demonstrates JupyterLab in a web browser, `.ipynb` files are
+a standard JSON format that you can open and execute in several other
+interfaces:
+
+### Visual Studio Code (VS Code)
+
+- **Edit and run notebooks directly in VS Code**: Install the official
+  [Jupyter extension for VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
+  and open any `.ipynb` file in the editor. Click **Select Kernel** in the
+  upper-right corner to choose your Python/Conda environment (for example,
+  `coderefinery`), then execute code and Markdown cells inline alongside VS Code
+  features such as code completion, an outline view, a variable inspector, and
+  built-in Git diffing.
+- **Launch JupyterLab in a browser from VS Code**: If you prefer the browser
+  JupyterLab interface while managing files inside VS Code, open VS Code's
+  integrated terminal (``Ctrl+` `` or `Terminal -> New Terminal`), activate
+  your environment, and run `jupyter-lab`. Open the printed `http://localhost:...`
+  link in your browser (or `Ctrl`/`Cmd`-click it directly in the terminal).
+
+### Other desktop and browser options
+
+- **JupyterLab Desktop**: A standalone cross-platform desktop application
+  ([JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)) that
+  runs JupyterLab without needing to launch a server manually from a terminal.
+- **Anaconda Navigator**: If you installed Python via Anaconda,
+  [Anaconda Navigator](https://docs.anaconda.com/navigator/) provides a
+  graphical launcher where you can select a Conda environment and start
+  JupyterLab or the classic Jupyter Notebook interface with one click.
+- **Classic Jupyter Notebook**: Running `jupyter notebook` opens the
+  document-focused Notebook interface (see the
+  [Jupyter getting-started guide](https://docs.jupyter.org/en/latest/start/index.html)).
+- **Hosted browser services**: Platforms such as Google Colab, GitHub
+  Codespaces, and [Binder](https://mybinder.org/) let you run notebooks in a
+  browser without a local installation.
+
+---
+
 (integrated-development-environments)=
 
-### Tools for writing, testing and debugging code
+## Tools for writing, testing and debugging code
 
 ```{admonition} What tools do you use for writing, testing, and debugging code?
 Some people prefer **terminal-based text editors** for writing code (e.g. Vi/Vim, Nano, Emacs, etc.).
 
 Others prefer **integrated development environments (IDEs)**,
-which can bring "everything" one needs for productive programming to one's fingertips.a
+which can bring "everything" one needs for productive programming to one's fingertips.
 
 Yet others prefer **code editors**, which are light-weight IDEs.
 
@@ -179,7 +220,7 @@ Yet others prefer **code editors**, which are light-weight IDEs.
 - Supports multiple programming languages
 
 **IDE**
-- If you are working with large code bases, then you should definitely checkout the IDE suitable for your programming language
+- If you are working with large code bases, then you should definitely check out the IDE suitable for your programming language
 - IDEs offer rich support for Debugging and Code refactoring
 - Focused on a single language
 
